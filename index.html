@@ -1,0 +1,57 @@
+彩<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinese Dragon Puzzle Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🐉 Chinese Dragon Puzzle Game</h1>
+        
+        <div class="difficulty-selector">
+            <span>选择难度：</span>
+            <button class="diff-btn active" data-grid="4">四宫格 (2×2)</button>
+            <button class="diff-btn" data-grid="6">六宫格 (2×3)</button>
+            <button class="diff-btn" data-grid="9">九宫格 (3×3)</button>
+            <button class="diff-btn" data-grid="12">十二宫格 (3×4)</button>
+        </div>
+
+        <div class="game-info">
+            <span>步数: <span id="moves">0</span></span>
+            <span>时间: <span id="timer">00:00</span></span>
+            <button id="shuffle-btn">重新打乱</button>
+            <button id="solve-btn">一键还原</button>
+        </div>
+
+        <div class="game-area">
+            <div class="original-image">
+                <h3>原图参考</h3>
+                <img id="original-img" src="" alt="原图" />
+            </div>
+            <div class="game-board" id="game-board"></div>
+            <div class="game-rules">
+                <h3>操作说明</h3>
+                <ol>
+                    <li>点击选中拼图块</li>
+                    <li>点击空白位置移动拼图</li>
+                    <li>点击另一块可交换位置</li>
+                    <li>拼出完整图案获胜</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="win-modal" id="win-modal">
+            <div class="modal-content">
+                <h2>🎉 恭喜完成！</h2>
+                <p>用时: <span id="final-time">00:00</span></p>
+                <p>步数: <span id="final-moves">0</span></p>
+                <button id="play-again">再玩一次</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
